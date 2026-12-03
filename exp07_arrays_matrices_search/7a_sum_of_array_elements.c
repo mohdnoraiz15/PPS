@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr[100];
+    int N;
+    int i;
+    int sum = 0;
+
+    printf("Enter the size of N elements: ");
+    scanf("%d", &N);
+
+    printf("Enter %d values into array:\n", N);
+
+    for (i = 0; i < N; i++)
+    {
+        scanf("%d", &arr[i]);
+        sum = sum + arr[i];
+    }
+
+    printf("Sum of array elements = %d\n", sum);
+
+    return 0;
+}
