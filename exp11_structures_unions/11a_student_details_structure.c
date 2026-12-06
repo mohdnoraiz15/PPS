@@ -29,9 +29,12 @@ scanf("%s", students.Branch);
 printf("Address: "); 
 scanf("%s", students.Address); 
 //Displaying Students details 
-    printf("\n printf("Name \t: "); 
-    Displaying Students Details printf("%s \n", students.name); 
-    printf("roll number \t: "); printf("%ld \n", students.rollnum); 
+    printf("\n--- Displaying Students Details--\n");
+        printf("Name \t: "); 
+   
+        printf("%s \n", students.name); 
+    printf("roll number \t: "); 
+    printf("%ld \n", students.rollnum); 
     printf("Branch \t: "); 
     
     printf("%s \n", students.Branch); 
