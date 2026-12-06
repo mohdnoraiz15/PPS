@@ -28,8 +28,8 @@ scanf("%s", students.Branch);
 //Address 
 printf("Address: "); 
 scanf("%s", students.Address); 
-//Displaying 
-Students details printf("\n printf("Name \t: "); 
+//Displaying Students details 
+    printf("\n printf("Name \t: "); 
     Displaying Students Details printf("%s \n", students.name); 
     printf("roll number \t: "); printf("%ld \n", students.rollnum); 
     printf("Branch \t: "); 
