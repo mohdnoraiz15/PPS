@@ -1,36 +1,42 @@
-#include <stdio.h>
+#include <stdio.h> 
+#include <stdlib.h> 
+#include <conio.h> 
+typedef struct 
+{ 
+long int rollnum; 
+char name[30]; 
+char Branch[20]; 
+char Address[200]; 
+} Student; 
+int main() 
 
-typedef struct
-{
-    long int rollnum;
-    char name[30];
-    char Branch[20];
-    char Address[200];
-} Student;
-
-int main()
-{
-    Student students;
-
-    printf("Enter any one Student Details\n\n");
-
-    printf("Name: ");
-    scanf(" %29[^\n]", students.name);
-
-    printf("Roll Number: ");
-    scanf("%ld", &students.rollnum);
-
-    printf("Branch: ");
-    scanf(" %19[^\n]", students.Branch);
-
-    printf("Address: ");
-    scanf(" %199[^\n]", students.Address);
-
-    printf("\nDisplaying Students Details\n");
-    printf("Name        : %s\n", students.name);
-    printf("Roll Number : %ld\n", students.rollnum);
-    printf("Branch      : %s\n", students.Branch);
-    printf("Address     : %s\n", students.Address);
-
-    return 0;
-}
+{ 
+int i; 
+char ch; 
+Student students; 
+clrscr(); 
+printf("Enter any one Student Details \n \n"); 
+//Name 
+printf("Name: "); 
+scanf("%[^\n]s", students.name); 
+//Roll Number 
+printf("RollNumber: "); 
+scanf("%ld", &students.rollnum); 
+//Branch
+printf("Branch: "); 
+scanf("%s", students.Branch); 
+//Address 
+printf("Address: "); 
+scanf("%s", students.Address); 
+//Displaying 
+Students details printf("\n printf("Name \t: "); 
+    Displaying Students Details printf("%s \n", students.name); 
+    printf("roll number \t: "); printf("%ld \n", students.rollnum); 
+    printf("Branch \t: "); 
+    
+    printf("%s \n", students.Branch); 
+    printf("Address \t: "); 
+    printf("%s \n", students.Address); 
+    getch(); 
+    return 0; 
+} 
